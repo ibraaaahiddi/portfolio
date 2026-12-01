@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ramadhan Iddi — AI Automation, Quality &amp; Content Portfolio</title>
+<meta name="description" content="A compact, proof-first portfolio for AI quality evaluation, data annotation, automation, virtual assistance, and design work.">
+<style>
+  :root {
+    --navy: #1f3a5f;
+    --ink: #17212e;
+    --muted: #5b6b7f;
+    --line: #e2e8f0;
+    --bg: #f5f7fa;
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--navy); }
+  a:focus-visible { outline: 3px solid #7aa2d4; outline-offset: 2px; border-radius: 3px; }
+  header {
+    background: var(--navy);
+    color: #fff;
+    padding: 40px 24px 34px;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; }
+  .brand { display: flex; align-items: center; gap: 16px; }
+  .mono {
+    width: 54px; height: 54px; flex: 0 0 54px;
+    border: 2px solid rgba(255,255,255,.55); border-radius: 12px;
+    display: grid; place-items: center;
+    font-weight: 700; font-size: 20px; letter-spacing: .5px;
+  }
+  header h1 { margin: 0; font-size: 27px; line-height: 1.2; letter-spacing: .2px; }
+  header p { margin: 6px 0 0; color: #cfe0f2; font-size: 15px; }
+  main { padding: 28px 24px 8px; }
+  section {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 22px 24px;
+    margin: 0 0 18px;
+  }
+  section h2 {
+    margin: 0 0 10px;
+    font-size: 18px;
+    color: var(--navy);
+    letter-spacing: .2px;
+  }
+  section p { margin: 0 0 10px; }
+  ul { margin: 8px 0 0; padding-left: 20px; }
+  li { margin: 5px 0; }
+  .lede { font-size: 17px; }
+  .meta { color: var(--muted); font-size: 14px; }
+  .pdf-frame {
+    width: 100%; height: 78vh; min-height: 420px;
+    border: 1px solid var(--line); border-radius: 10px; background: #fff;
+  }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 14px; }
+  .btn {
+    display: inline-block; padding: 10px 18px; border-radius: 8px;
+    background: var(--navy); color: #fff; text-decoration: none; font-weight: 600;
+    border: 1px solid var(--navy);
+  }
+  .btn:hover { background: #2a4c78; }
+  .btn.secondary { background: transparent; color: var(--navy); }
+  .btn.secondary:hover { background: #eef3f9; }
+  footer { padding: 10px 24px 44px; color: var(--muted); font-size: 14px; }
+  footer .wrap { border-top: 1px solid var(--line); padding-top: 18px; }
+  @media (max-width: 560px) {
+    header { padding: 28px 18px 24px; }
+    main, footer { padding-left: 16px; padding-right: 16px; }
+    section { padding: 18px 16px; }
+    header h1 { font-size: 22px; }
+  }
+  @media print {
+    body { background: #fff; }
+    header { background: #fff; color: var(--navy); border-bottom: 2px solid var(--navy); }
+    header p { color: var(--muted); }
+    section { break-inside: avoid; border-color: #cbd5e0; }
+    .pdf-frame, .actions { display: none; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap brand">
+    <div class="mono" aria-hidden="true">RI</div>
+    <div>
+      <h1>Ramadhan Iddi</h1>
+      <p>AI Automation, Quality &amp; Content — evaluation, annotation, automation, virtual assistance, and design</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section aria-labelledby="intro">
+    <h2 id="intro">Portfolio</h2>
+    <p class="lede">A compact, proof-first portfolio for AI quality evaluation, data annotation, automation, virtual assistance, and design work. No personal contact details are published here; use the contact form on the platform where you found this page.</p>
+    <p class="meta">The full portfolio is embedded below and available to download as a PDF.</p>
+  </section>
+
+  <section aria-labelledby="jarvis">
+    <h2 id="jarvis">JARVIS Command Prototype</h2>
+    <p>A small, public Python prototype that turns one instruction into one simple local task.</p>
+    <ul>
+      <li>Commands: create a folder, list files, write a timestamped note, open a safe http(s) URL, and optionally take a screenshot.</li>
+      <li>Safety: local workspace sandbox, validated folder names, path-traversal checks, and http(s)-only URL validation.</li>
+      <li>Quality: six unit tests, a README, and a clear &ldquo;not the full assistant&rdquo; scope.</li>
+      <li>Why it matters: demonstrates command parsing, safe execution boundaries, CLI design, testing, and documentation.</li>
+    </ul>
+    <p><a href="https://github.com/ibraaaahiddi/jarvis-command-prototype">View the source on GitHub &rarr;</a></p>
+  </section>
+
+  <section aria-labelledby="quality">
+    <h2 id="quality">AI Quality Evaluation &amp; Data Annotation</h2>
+    <p>Hands-on work evaluating conversational AI outputs and annotating datasets.</p>
+    <ul>
+      <li>Multi-turn evaluation prompts (1&ndash;5 turns) testing personal-context integration.</li>
+      <li>Grounding and fact verification; hallucination detection; forced-connection checks.</li>
+      <li>Side-by-Side (SxS) model rankings with evidence-backed rationales citing turns and passages.</li>
+      <li>Policy compliance, naturalness checks, edge-case reporting, and data hygiene.</li>
+      <li>Dataset annotation for fluency, instruction alignment, and quality review.</li>
+    </ul>
+    <p class="meta">Samples: redacted evaluation samples and rubrics are available on request.</p>
+  </section>
+
+  <section aria-labelledby="documentary">
+    <h2 id="documentary">Documentary Production &amp; QA</h2>
+    <p>A 12:59.97 archival documentary project, produced and QA&rsquo;d under a stage-gated workflow.</p>
+    <ul>
+      <li>1920&times;1080, 30&nbsp;fps, H.264/AAC; 23,399 frames; 170 shots; 58 unique assets.</li>
+      <li>318 caption groups / 1,532 words, burned-in plus SRT, no overlaps.</li>
+      <li>Final QA: 0 render errors, 0 missing files, 0 frame seams, 6 spot stills reviewed.</li>
+      <li>Source rules: public-domain/CC0/owned assets, honest labels, no music or instruments, human media review before publishing.</li>
+      <li>Tools: Remotion, OpenMontage, FFmpeg/ffprobe, caption and source-review pipelines.</li>
+    </ul>
+    <p><a href="https://www.youtube.com/watch?v=hatWjouTmJk">Watch the documentary &rarr;</a></p>
+  </section>
+
+  <section aria-labelledby="va">
+    <h2 id="va">Virtual Assistance &amp; Remote Operations</h2>
+    <ul>
+      <li>Research, data entry, document preparation, scheduling, and written updates.</li>
+      <li>AI-assisted research and content workflows with accuracy checks.</li>
+      <li>Task trackers, content calendars, and handover notes.</li>
+      <li>Remote delivery with deadline focus and a daily Pacific Time overlap.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="design">
+    <h2 id="design">Design &amp; Content</h2>
+    <ul>
+      <li>UI/UX wireframes, prototypes, and user flows.</li>
+      <li>Branding kits, social-media templates, posters, and digital campaign assets.</li>
+      <li>Tools: Figma, Canva, Adobe Photoshop, Adobe Illustrator, Adobe XD, Notion, Google Workspace.</li>
+      <li>Design QA: consistency, accessibility, typography, colour, and mobile-first checks.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="services">
+    <h2 id="services">Services</h2>
+    <ul>
+      <li>AI response evaluation and prompt testing.</li>
+      <li>Data annotation and QA.</li>
+      <li>Small Python automation scripts.</li>
+      <li>Virtual assistance, research, and documentation.</li>
+      <li>UI/UX and graphic design.</li>
+      <li>Documentary/content production QA.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="pdf">
+    <h2 id="pdf">Full portfolio (PDF)</h2>
+    <iframe class="pdf-frame" src="Ramadhan-Iddi-Portfolio.pdf" title="Ramadhan Iddi portfolio (PDF)"></iframe>
+    <div class="actions">
+      <a class="btn" href="Ramadhan-Iddi-Portfolio.pdf" download>Download PDF</a>
+      <a class="btn secondary" href="Ramadhan-Iddi-Portfolio.pdf" target="_blank" rel="noopener">Open in a new tab</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Contact: use the contact form on the platform where you found this portfolio. Please do not request off-platform payments or account sharing.</p>
+  </div>
+</footer>
+</body>
+</html>
